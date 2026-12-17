@@ -1,6 +1,6 @@
 # Datenschutzerklärung Vinamo
 
-Stand: 11.12.2026
+Stand: 17.12.2026
 
 ## 1. Wer ist verantwortlich?
 
@@ -38,6 +38,10 @@ gespeicherten Weinen – es wird keine Online-Weindatenbank abgefragt.
 die eingebaute Übersetzung von iOS (Apple Translation). Vinamo sendet den Text an keinen Server.
 Apple übersetzt auf dem Gerät; fehlt ein Sprachpaket, lädt iOS es nach deiner Bestätigung von
 Apple herunter. Es gelten dafür die Datenschutzbestimmungen von Apple.
+
+**Bild im Internet suchen (freiwillig):** Tippst du darauf, öffnet sich die Bildersuche von
+**DuckDuckGo** in deinem Browser. Dabei werden die Angaben zum Wein (Weingut, Name, Jahrgang) als
+Suchbegriff an DuckDuckGo übergeben; es gelten die Datenschutzbestimmungen von DuckDuckGo.
 
 ## 4. Berechtigungen auf dem iPhone
 
@@ -132,7 +136,7 @@ ausdrücklichen Zustimmung.
 
 # Privacy Policy Vinamo (English)
 
-Last updated: 11 December 2026
+Last updated: 17 December 2026
 
 *Translation of the German version above; in case of doubt the German version applies.*
 
@@ -170,6 +174,10 @@ is queried.
 iOS translation (Apple Translation). Vinamo does not send the text to any server. Apple
 translates on the device; if a language pack is missing, iOS downloads it from Apple after you
 confirm. Apple's privacy policy applies to this.
+
+**Search the web for a picture (optional):** If you tap this, the **DuckDuckGo** image search opens in
+your browser. The wine details (producer, name, vintage) are passed to DuckDuckGo as the search term;
+DuckDuckGo's privacy policy applies.
 
 ## 4. Permissions on the iPhone
 
