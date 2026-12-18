@@ -1,6 +1,6 @@
 # Datenschutzerklärung Vinamo
 
-Stand: 17.12.2026
+Stand: 18.12.2026
 
 ## 1. Wer ist verantwortlich?
 
@@ -23,15 +23,20 @@ markus.gausteter2@gmail.com
 Du kannst in der App unter anderem eintragen: Weine (z. B. Weingut, Name, Jahrgang, Rebsorte,
 Herkunft, Barcode), Käufe und Preise, entnommene Flaschen, Lagerplätze und Regale,
 Verkostungsnotizen mit Bewertung, Anlass und Ort, Merkliste und Lieblingsweine sowie Fotos
-(Etiketten, Titelbild).
+(Etiketten, Titelbild, Rechnungen).
+
+**Rechnungen:** Zu einem Kauf kannst du ein Foto oder einen Screenshot der Rechnung ablegen. Eine
+Rechnung kann persönliche Angaben enthalten, etwa deinen Namen, deine Anschrift oder eine
+Kundennummer. Auch sie bleibt **nur auf deinem iPhone** und kommt nur in eine Datensicherung, wenn
+du „Fotos einschließen“ wählst.
 
 Diese Daten werden **ausschließlich lokal auf deinem iPhone** gespeichert, im geschützten Bereich
 der App. iOS verschlüsselt den Speicher des Geräts. Wir haben keinen Zugriff darauf. Löschst du
 die App, entfernt iOS diese Daten mit.
 
-**Texterkennung auf dem Gerät:** Beim „Etikett scannen“ liest die App den Text auf dem Foto mit
-der Texterkennung von iOS (Apple Vision). Das geschieht **auf dem iPhone selbst**; das Foto wird
-dafür nicht hochgeladen. Auch der Abgleich gescannter Barcodes geschieht nur mit deinen eigenen,
+**Texterkennung auf dem Gerät:** Beim „Etikett scannen“ und bei „Rechnung einlesen“ liest die App
+den Text auf dem Bild mit der Texterkennung von iOS (Apple Vision). Das geschieht **auf dem iPhone
+selbst**; das Bild wird dafür nicht hochgeladen. Auch der Abgleich gescannter Barcodes geschieht nur mit deinen eigenen,
 gespeicherten Weinen – es wird keine Online-Weindatenbank abgefragt.
 
 **Übersetzung des Rückenetiketts:** Tippst du beim Rückenetikett auf „Übersetzen“, öffnet die App
@@ -39,17 +44,13 @@ die eingebaute Übersetzung von iOS (Apple Translation). Vinamo sendet den Text 
 Apple übersetzt auf dem Gerät; fehlt ein Sprachpaket, lädt iOS es nach deiner Bestätigung von
 Apple herunter. Es gelten dafür die Datenschutzbestimmungen von Apple.
 
-**Bild im Internet suchen (freiwillig):** Tippst du darauf, öffnet sich die Bildersuche von
-**DuckDuckGo** in deinem Browser. Dabei werden die Angaben zum Wein (Weingut, Name, Jahrgang) als
-Suchbegriff an DuckDuckGo übergeben; es gelten die Datenschutzbestimmungen von DuckDuckGo.
-
 ## 4. Berechtigungen auf dem iPhone
 
 Die App fragt nur nach Berechtigungen, wenn du eine Funktion nutzt, die sie braucht. Du kannst sie
 jederzeit in den iOS-Einstellungen ändern.
 
-- **Kamera:** um ein Etikett zu fotografieren oder einen Barcode zu scannen.
-- **Fotos:** um ein vorhandenes Bild als Etikett-Foto oder Titelbild auszuwählen. Die App liest
+- **Kamera:** um ein Etikett oder eine Rechnung zu fotografieren oder einen Barcode zu scannen.
+- **Fotos:** um ein vorhandenes Bild als Etikett-Foto, Rechnung oder Titelbild auszuwählen. Die App liest
   nur die Bilder, die du auswählst.
 - **Face ID / Code (App-Sperre, freiwillig):** Die Prüfung übernimmt iOS. Die App erfährt nur, ob
   sie erfolgreich war – sie erhält keine Gesichtsdaten und keinen Code.
@@ -109,7 +110,8 @@ möchtest.
 
 Wir verwenden diese Angaben nur, um die Testversion zu verteilen, Fehler zu beheben und die App zu
 verbessern (Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO – Teilnahme am Test, bzw. lit. f –
-berechtigtes Interesse an einer funktionierenden App). Wir speichern sie bis zum Ende der Testphase.
+berechtigtes Interesse an einer funktionierenden App) und löschen sie, sobald sie dafür nicht mehr
+nötig sind.
 
 ## 9. Kontakt per E-Mail
 
@@ -136,7 +138,7 @@ ausdrücklichen Zustimmung.
 
 # Privacy Policy Vinamo (English)
 
-Last updated: 17 December 2026
+Last updated: 18 December 2026
 
 *Translation of the German version above; in case of doubt the German version applies.*
 
@@ -160,14 +162,18 @@ markus.gausteter2@gmail.com
 
 You can enter, among other things: wines (e.g. producer, name, vintage, grape, origin, barcode),
 purchases and prices, bottles taken out, storage places and racks, tasting notes with rating,
-occasion and place, wishlist and favourites, and photos (labels, cover picture).
+occasion and place, wishlist and favourites, and photos (labels, cover picture, invoices).
+
+**Invoices:** You can keep a photo or screenshot of the invoice with a purchase. An invoice may
+contain personal details such as your name, address or a customer number. It also stays **only on
+your iPhone** and is only included in a backup if you choose "include photos".
 
 This data is stored **only locally on your iPhone**, in the app's protected area. iOS encrypts
 the device storage. We have no access to it. If you delete the app, iOS removes this data too.
 
-**On-device text recognition:** When you scan a label, the app reads the text in the photo using
-the iOS text recognition (Apple Vision). This happens **on the iPhone itself**; the photo is not
-uploaded. Scanned barcodes are only compared with your own saved wines – no online wine database
+**On-device text recognition:** When you scan a label or read an invoice, the app reads the text in
+the picture using the iOS text recognition (Apple Vision). This happens **on the iPhone itself**;
+the picture is not uploaded. Scanned barcodes are only compared with your own saved wines – no online wine database
 is queried.
 
 **Back label translation:** If you tap "Translate" on the back label, the app opens the built-in
@@ -175,17 +181,13 @@ iOS translation (Apple Translation). Vinamo does not send the text to any server
 translates on the device; if a language pack is missing, iOS downloads it from Apple after you
 confirm. Apple's privacy policy applies to this.
 
-**Search the web for a picture (optional):** If you tap this, the **DuckDuckGo** image search opens in
-your browser. The wine details (producer, name, vintage) are passed to DuckDuckGo as the search term;
-DuckDuckGo's privacy policy applies.
-
 ## 4. Permissions on the iPhone
 
 The app only asks for a permission when you use a feature that needs it. You can change them at
 any time in the iOS Settings.
 
-- **Camera:** to photograph a label or scan a barcode.
-- **Photos:** to pick an existing picture as label photo or cover picture. The app only reads the
+- **Camera:** to photograph a label or an invoice, or to scan a barcode.
+- **Photos:** to pick an existing picture as label photo, invoice or cover picture. The app only reads the
   pictures you select.
 - **Face ID / passcode (app lock, optional):** iOS performs the check. The app only learns whether
   it succeeded – it receives no face data and no passcode.
@@ -239,7 +241,7 @@ Cover such details before sending if you do not want to share them.
 
 We use this information only to distribute the test version, fix errors and improve the app
 (legal basis: Art. 6(1)(b) GDPR – taking part in the test, or (f) – legitimate interest in a
-working app). We keep them until the end of the test phase.
+working app) and delete them as soon as they are no longer needed for this.
 
 ## 9. Contact by email
 
